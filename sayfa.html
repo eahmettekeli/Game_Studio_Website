@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Ahmet Tekeli Game Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Üst Menü -->
+  <div class="site-header" id="ust">
+    <div class="container header-row">
+      <h1 class="logo">Ahmet Tekeli Game Studio</h1>
+      <div class="nav">
+        <a href="#oyunlar">Oyunlar</a>
+        <a href="#haberler">Haberler</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kahraman Alanı -->
+  <div class="hero">
+    <div class="container">
+      <h2>Yeni Dünyalar, Rekabet ve Gerilim</h2>
+      <p>MMO, taktik nişancı ve hayatta kalma türlerinde deneyim sunuyoruz.</p>
+      <a class="btn" href="#oyunlar">Oyunlarımızı Keşfet</a>
+    </div>
+  </div>
+
+  <div class="main-content">
+
+    <!-- Oyunlar -->
+    <div id="oyunlar" class="section">
+      <div class="container">
+        <h3>Oyunlarımız</h3>
+
+        <div class="cards">
+          <div class="card">
+            <img src="pictures/Silkroad.jpg" alt="Silkroad görseli">
+            <h4>Silkroad</h4>
+            <p>Doğu’nun efsanevi ticaret yollarında PvE/PvP deneyimi. Lonca savaşları ve görev dizileri.</p>
+          </div>
+
+          <div class="card">
+            <img src="pictures/Valorant.jpg" alt="Valorant görseli">
+            <h4>Valorant</h4>
+            <p>Keskin nişancı mekaniği ve ajan yetenekleri ile taktik 5v5 karşılaşmalar.</p>
+          </div>
+
+          <div class="card">
+            <img src="pictures/Counter Strike.jpg" alt="Counter-Strike görseli">
+            <h4>Counter-Strike</h4>
+            <p>Klasik bomba imha modları, rekabetçi dereceli eşleşme ve atölye haritaları.</p>
+          </div>
+
+          <div class="card">
+            <img src="pictures/Dead By Daylight.jpg" alt="Dead by Daylight görseli">
+            <h4>Dead By Daylight</h4>
+            <p>Bir katile karşı dört kurtulan. Gerilim, saklanma ve takım koordinasyonu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Haberler -->
+    <div id="haberler" class="section section-alt">
+      <div class="container">
+        <h3>Haberler & Duyurular</h3>
+
+        <div class="news">
+          <div class="news-item">
+            <h4>Turnuva: Nova Clash 2025</h4>
+            <p>Eylül ayında Valorant ve CS için çevrim içi turnuva. Kayıtlar yakında açılıyor.</p>
+            <small>Güncelleme: 10 Ağustos 2025</small>
+          </div>
+
+          <div class="news-item">
+            <h4>Silkroad Sezon 2</h4>
+            <p>Yeni bölge, denge yamaları ve lonca sıralamaları sıfırlanıyor.</p>
+            <small>Güncelleme: 05 Ağustos 2025</small>
+          </div>
+
+          <div class="news-item">
+            <h4>DbD İçerik Paketi</h4>
+            <p>Özel kozmetikler ve sınırlı süreli etkinlik görevleri.</p>
+            <small>Güncelleme: 28 Temmuz 2025</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hakkımızda -->
+    <div id="hakkimizda" class="section">
+      <div class="container about">
+        <div class="about-text">
+          <h3>Hakkımızda</h3>
+          <p>Ahmet Tekeli Game Studio, rekabetçi ve topluluk odaklı oyunlar geliştiren bağımsız bir ekip. 
+             Oyuncu geri bildirimleriyle güncellenen dengeli sistemlere inanıyoruz.</p>
+          <ul>
+            <li>Adil oyun ve net denge ilkeleri</li>
+            <li>Global turnuva ve topluluk etkinlikleri</li>
+            <li>Çapraz platform iyileştirmeleri</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="pictures/Ofis.jpg" alt="Stüdyo çalışma alanı">
+        </div>
+      </div>
+    </div>
+
+    <!-- İletişim -->
+<div id="iletisim" class="section section-alt">
+  <div class="container contact-row">
+
+    <!-- İletişim Formu -->
+    <div class="contact-form">
+      <h3>İletişim</h3>
+      <form class="form" action="#" method="post" novalidate>
+        <label for="ad">Ad Soyad</label>
+        <input id="ad" name="ad" type="text" placeholder="Adınız" required>
+
+        <label for="eposta">E-posta</label>
+        <input id="eposta" name="eposta" type="email" placeholder="ornek@mail.com" required>
+
+        <label for="mesaj">Mesajınız</label>
+        <textarea id="mesaj" name="mesaj" rows="4" placeholder="Bize yazın..." required></textarea>
+
+        <button class="btn" type="submit">Gönder</button>
+      </form>
+    </div>
+
+    <!-- Harita -->
+    <div class="contact-map">
+      <h3>Merkez Ofis</h3>
+      <div class="map-container">
+        <iframe 
+          src="https://maps.google.com/maps?q=İstanbul&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+          frameborder="0" 
+          allowfullscreen 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+</div>
+  <!-- Alt Bilgi -->
+  <div class="footer">
+    <div class="container footer-row">
+      <p>© 2025 Ahmet Tekeli Game Studio</p>
+    </div>
+  </div>
+
+</body>
+</html>
